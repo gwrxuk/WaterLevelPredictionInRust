@@ -250,9 +250,7 @@ Sample  Actual  Predicted  Error
 ...
 ```
 
-## License
 
-This project is provided as educational material for learning linear regression implementation in Rust.
 
 ## Contributing
 
